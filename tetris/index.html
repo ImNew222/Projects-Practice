@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minimalist Tetris</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="page">
+        <p class="title-name">Tetris Game</p>
+    <div id="game">
+      <div class="left">
+        <canvas id="playfield"></canvas>
+      </div>
+
+      <div class="right">
+        <div class="scoreboard">
+          <div>Score: <span id="score">0</span></div>
+          <div>High: <span id="highscore">0</span></div>
+          <div>Combo: <span id="combo">0</span></div>
+        </div>
+
+        <div class="next-section">
+          <div class="next-label">NEXT</div>
+          <canvas id="nextCanvas" width="96" height="96"></canvas>
+        </div>
+
+        <div class="controls">
+          <button id="retry">Retry</button>
+          <button id="reset">Reset</button>
+        </div>
+      </div>
+
+      <!-- Game over overlay -->
+      <div id="gameOver" class="overlay hidden">
+        <div class="overlay-card">
+          <h2>Game Over</h2>
+          <p>Score: <span id="finalScore">0</span></p>
+          <button id="playAgain">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
